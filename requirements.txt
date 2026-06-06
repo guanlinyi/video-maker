@@ -1,0 +1,20 @@
+# 核心依赖
+torch>=2.0
+torchaudio
+soundfile
+numpy
+moviepy
+
+# 视频渲染
+ffmpeg-python
+
+# 声音克隆（GPT-SoVITS）
+# 需额外部署 GPT-SoVITS 模型，见 README
+
+# 对比分析
+scipy
+
+# 手机端服务（可选）
+# fastapi
+# uvicorn
+# python-multipart

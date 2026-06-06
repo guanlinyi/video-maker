@@ -1,0 +1,9 @@
+.tts_cache/
+__pycache__/
+*.pyc
+output/
+*.mp4
+*.wav
+.DS_Store
+voices/test/
+uploads/
